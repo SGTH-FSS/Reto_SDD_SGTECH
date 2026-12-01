@@ -1,0 +1,15 @@
+# Dependencias y compilados
+node_modules/
+.next/
+dist/
+
+# Archivos generados en ejecución
+out/
+
+# Secretos: la clave del modelo nunca va al repositorio
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
